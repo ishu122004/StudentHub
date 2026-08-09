@@ -110,7 +110,7 @@ const Home = () => {
                                         </p>
                                     </div>
 
-                                    <p className="text-gray-500 mt-2 sm:mt-0">
+                                    <p className="text-gray-500 mt-1 sm:mt-0">
                                         {item.email}
                                     </p>
 
