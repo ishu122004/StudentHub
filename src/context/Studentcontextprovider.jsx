@@ -6,10 +6,10 @@ const Studentcontext=createContext()
 const Studentcontextprovider=({children})=>{
     const [student,setstudent]=useState([
         {id:1,name:"Iswarya",department:"CSE",age:21,email:"iswarya@gmail.com"},
-        {id:2,name:"Sara",department:"ECE",age:19,email:"prasanna@gmail.com"},
-        {id:3,name:"Meena",department:"IT",age:22,email:"meena@gmail.com"},
-        {id:4,name:"Kala",department:"Mech",age:22,email:"kala@gmail.com"},
-        {id:5,name:"Devi",department:"MCA",age:21,email:"devi@gmail.com"},
+        {id:2,name:"Sara",department:"ECE",age:19,email:"sara@gmail.com"},
+        {id:3,name:"Raj",department:"IT",age:22,email:"raj@gmail.com"},
+        {id:4,name:"Nithi",department:"Mech",age:22,email:"nithi@gmail.com"},
+        {id:5,name:"Ramesh",department:"MCA",age:21,email:"ramesh@gmail.com"},
         
     ])
     const [addstudent,setaddstudent]=useState([])

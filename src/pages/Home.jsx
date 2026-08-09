@@ -130,10 +130,7 @@ const Home = () => {
         StudentHub • Student Management System
     </p>
 
-    <p className="text-xs text-gray-400 mt-1">
-        Manage student records with a simple and user-friendly dashboard.
-    </p>
-
+    
     <p className="text-xs text-gray-400 mt-2">
         Built with React.js • Tailwind CSS
     </p>
