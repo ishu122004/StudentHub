@@ -84,14 +84,14 @@ const Addstudent = () => {
     }
 
     return (
-        <div className="min-h-screen bg-[#FEF1F6] flex justify-center items-start px-4 py-10">
+        <div className="h-fit bg-[#FEF1F6] flex justify-center items-start px-4 py-10">
 
-            <div className="w-full max-w-2xl bg-white rounded-2xl shadow-lg p-6 sm:p-8">
+            <div className="w-full max-w-2xl rounded-2xl p-6 sm:p-8">
 
                 {/* Heading */}
                 <div className="text-center mb-8">
-                    <h1 className="text-3xl font-bold text-[#fc074c]">
-                        Add New Student
+                    <h1 className="text-2xl font-bold text-[#fc074c]">
+                        New Student
                     </h1>
 
                     <p className="text-gray-500 mt-2">

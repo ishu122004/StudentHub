@@ -25,7 +25,7 @@ const Header = () => {
 
                 {/* Search */}
 
-                <div className="mt-5 flex justify-between">
+                <div className="mt-5 flex gap-2">
 
                     <input type="text" value={search} onChange={(evt) => setsearch(evt.target.value)} className="w-full md:w-[50%] border border-pink-200 rounded-md px-4 py-2 outline-none focus:ring-2 focus:ring-pink-300"
                         placeholder="Search student by name..."/>

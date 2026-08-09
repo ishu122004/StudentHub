@@ -55,7 +55,7 @@ const filteredstudent=student.filter((item)=>item.name.toLowerCase().includes(se
 
 return(
 
-<div className="min-h-screen bg-[#FEF1F6] p-4 md:p-8">
+<div className="h-fit bg-[#FEF1F6] p-4 md:p-8">
 
     <div className="max-w-7xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
 

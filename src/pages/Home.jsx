@@ -61,7 +61,7 @@ const Home = () => {
 
 
                 {/* Student List */}
-                <div className="bg-white rounded-xl shadow-md p-5">
+                <div className="bg-white rounded-xl shadow-md p-5 h-fit">
 
                     <Studentlist />
 
@@ -69,7 +69,7 @@ const Home = () => {
 
 
                 {/* Add Student */}
-                <div className="bg-white rounded-xl shadow-md p-6 mt-6">
+                <div className="rounded-xl shadow-md mt-2 h-fit">
 
                     <Addstudent />
 
